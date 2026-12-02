@@ -10,4 +10,3 @@ playwright-report
 test-results
 src/content
 next-env.d.ts
-tsconfig.json
