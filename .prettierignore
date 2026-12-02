@@ -9,3 +9,4 @@ out
 playwright-report
 test-results
 src/content
+next-env.d.ts
